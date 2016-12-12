@@ -52,7 +52,7 @@ Validation, Indentation et sécurisation du code
 
 
 ### Membres de l’équipe
-* Charles Eilenbecker
-* Flavio De Melo (git master)
-* Hicham Ahrach
-* Salia Bodian (lead-dev)
+* Charles Eilenbecker (Lead Creative)
+* Flavio De Melo (Git Master)
+* Hicham Ahrach (Lead Production Manager)
+* Salia Bodian (Lead Developper)
